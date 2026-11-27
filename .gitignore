@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+server.log
+server-error.log
+vite.log
+vite-error.log
